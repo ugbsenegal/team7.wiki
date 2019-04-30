@@ -8,5 +8,5 @@
    El sedy Ba
 ![](https://github.com/ugbsenegal/team7/blob/master/elsedyba.jpg)
 
-[ video projet](https://github.com/ugbsenegal/team7/blob/master/demo.mp4)
+[video projet](https://www.youtube.com/watch?v=GiGeUYSLZf4&feature=youtu.be)
 
