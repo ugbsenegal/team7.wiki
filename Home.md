@@ -7,3 +7,4 @@
 ![](https://github.com/ugbsenegal/team7/blob/master/IMG-20181106-WA0029.jpg)
    El sedy Ba
 ![](https://github.com/ugbsenegal/team7/blob/master/elsedyba.jpg)
+
